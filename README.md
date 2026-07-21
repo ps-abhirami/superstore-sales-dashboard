@@ -87,5 +87,4 @@ This dashboard was built to turn raw retail transaction data into a clear, decis
 ## 👤 Author
 
 **Abhirami P S**
-Data Analyst | Python · SQL · Power BI
 [LinkedIn](https://www.linkedin.com/in/abhirami-ps) · [GitHub](https://github.com/ps-abhirami)
